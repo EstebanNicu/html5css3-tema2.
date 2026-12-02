@@ -1,0 +1,155 @@
+article, section, aside, nav, header, footer, figure, figcaption, main {
+  display: block;
+}
+
+html {
+  background-color: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 25px 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: -webkit-linear-gradient(top, rgb(227, 76, 38) 0%, rgba(240, 101, 41, 0) 90%);
+  background: -moz-linear-gradient(top, rgb(227, 76, 38) 0%, rgba(240, 101, 41, 0) 90%);
+  background: linear-gradient(to bottom, rgb(227, 76, 38) 0%, rgba(240, 101, 41, 0) 90%);
+}
+
+#page {
+  width: 960px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 20px;
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  box-shadow: 10px 10px 10px gray;
+  -webkit-box-shadow: 10px 10px 10px gray;
+  -moz-box-shadow: 10px 10px 10px gray;
+}
+
+#page > header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 25px;
+  color: #ffffff;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  background: -webkit-linear-gradient(top, #017089, #27AADE);
+  background: -moz-linear-gradient(top, #017089, #27AADE);
+  background: linear-gradient(to bottom, #017089, #27AADE);
+}
+
+#page > header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+#page > header img {
+  height: 40px;
+  width: auto;
+}
+
+#page > nav {
+  padding: 14px 20px;
+  background: -webkit-linear-gradient(top, rgb(213, 186, 50), rgb(255, 218, 62));
+  background: -moz-linear-gradient(top, rgb(213, 186, 50), rgb(255, 218, 62));
+  background: linear-gradient(to bottom, rgb(213, 186, 50), rgb(255, 218, 62));
+}
+
+#page > nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-around;
+}
+
+#page > nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+#page > nav a:hover {
+  color: orange;
+}
+
+#page > main {
+  background-color: #ffffff;
+  padding: 20px 15px;
+}
+
+#page > main > section {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+#page > main article {
+  flex: 1;
+  margin: 8px;
+  padding: 18px 22px;
+  text-align: center;
+  border-style: solid;
+  border-width: 78px 24px 78px 24px;
+  -webkit-border-image: url("recursos/movil.png") 78 24 78 24 stretch;
+  -moz-border-image: url("recursos/movil.png") 78 24 78 24 stretch;
+  border-image: url("recursos/movil.png") 78 24 78 24 stretch;
+}
+
+#page > main article img {
+  max-width: 110px;
+  height: auto;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+
+#page > main article p {
+  font-size: 13px;
+  line-height: 1.45;
+  text-align: left;
+  margin: 8px 0 0 0;
+}
+
+#page > main article h2 {
+  margin: 8px 0;
+  font-size: 18px;
+  text-shadow: 2px 2px 2px gray;
+}
+
+#page > main article img[src*="javascript"] {
+  background: -webkit-radial-gradient(circle, #ffffff 0%, #cecece 200%);
+  background: -moz-radial-gradient(circle, #ffffff 0%, #cecece 200%);
+  background: radial-gradient(circle, #ffffff 0%, #cecece 200%);
+  padding: 8px;
+}
+
+#page > footer {
+  padding: 14px 20px;
+  text-align: center;
+  color: #ffffff;
+  font-size: 12px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  background: -webkit-linear-gradient(bottom, #017089, #27AADE);
+  background: -moz-linear-gradient(bottom, #017089, #27AADE);
+  background: linear-gradient(to top, #017089, #27AADE);
+}
+
+#page > footer small {
+  display: block;
+  margin-bottom: 4px;
+}
+
+#page > footer address {
+  font-style: italic;
+}
+
+#page > footer a {
+  color: #ffffff;
+}
